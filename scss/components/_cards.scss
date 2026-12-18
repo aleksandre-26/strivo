@@ -1,0 +1,163 @@
+@use '../abstracts' as *;
+.section-intro {
+  text-align: center;
+  h2 {
+    margin: 0.65rem 0 0.75rem;
+  }
+  p:last-child {
+    font-size: 0.9rem;
+    color: $muted;
+  }
+}
+.product-list,
+.benefit-list {
+  @include flex-columns(4);
+}
+.product-card {
+  background: white;
+  border-radius: $radius;
+  padding: 0.55rem;
+  box-shadow: $shadow;
+  display: flex;
+  flex-direction: column;
+  transition: transform $ease;
+  &:hover {
+    transform: translateY(-3px);
+  }
+}
+.product-photo {
+  border: 1px solid #f0f0ef;
+  border-radius: 0.55rem;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+  }
+}
+.badge {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  padding: 0.14rem 0.45rem;
+  border-radius: 0.25rem;
+  color: white;
+  background: $orange;
+  font-weight: 700;
+  font-size: 0.63rem;
+}
+.card-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: #f8f8f7;
+  border-radius: 0.55rem;
+  padding: 0.7rem;
+  margin-top: 0.7rem;
+  small {
+    color: $muted;
+  }
+  h3 {
+    font-size: 1rem;
+    margin: 0.15rem 0 0.65rem;
+  }
+}
+.card-actions {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: space-between;
+  .button {
+    border-radius: 2rem;
+    font-size: 0.78rem;
+    padding: 0.48rem 1rem;
+  }
+}
+.benefits {
+  padding-bottom: clamp(2.5rem, 6vw, 5.25rem);
+}
+.benefit-list {
+  margin-top: clamp(1rem, 4vw, 3.5rem);
+  article {
+    background: white;
+    border-radius: $radius;
+    text-align: center;
+    padding: 1.6rem 0.5rem 1.3rem;
+  }
+  span {
+    @include center;
+    margin: 0 auto 0.6rem;
+    background: #ffeded;
+    color: $orange;
+    border-radius: 50%;
+    width: 4rem;
+    height: 4rem;
+  }
+  .icon {
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+  }
+  p {
+    font-size: 0.875rem;
+    color: $muted;
+  }
+}
+@include below($tablet) {
+  .product-list {
+    @include flex-columns(3, 1rem);
+  }
+}
+@include below($tablet) {
+  .benefit-list, .arrivals .product-list {
+    @include flex-columns(2, 1rem);
+  }
+}
+@include below($mobile) {
+  .product-list, .benefit-list, .arrivals .product-list {
+    @include flex-columns(2, .75rem);
+  }
+  .card-info {
+    margin: 0;
+    padding: 0.5rem 0 0;
+    background: white;
+  }
+  .card-info small {
+    font-size: 0.67rem;
+  }
+  .card-info h3 {
+    font-size: 0.88rem;
+    margin: 0.2rem 0;
+  }
+  .product-photo {
+    border: 0;
+  }
+  .card-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.3rem;
+  }
+  .card-actions .button {
+    width: 100%;
+    padding: 0.72rem 0.2rem;
+    border-radius: 0.5rem;
+  }
+  .benefit-list article {
+    padding: 1rem 0.4rem;
+  }
+  .benefit-list span {
+    width: 3rem;
+    height: 3rem;
+  }
+  .benefit-list h3 {
+    font-size: 0.95rem;
+  }
+  .benefit-list p {
+    font-size: 0.78rem;
+  }
+}

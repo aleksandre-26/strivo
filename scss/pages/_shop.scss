@@ -1,0 +1,139 @@
+@use '../abstracts' as *;
+.interior {
+  padding-top: clamp(7.5rem, 11vw, 11rem);
+  padding-bottom: clamp(3rem, 6vw, 6rem);
+  min-height: 65vh;
+  > h1 {
+    margin: 1.3rem 0 2rem;
+  }
+  > .button {
+    margin-top: 1rem;
+  }
+}
+.crumb {
+  color: $muted;
+  font-size: 0.85rem;
+  margin-bottom: 1.6rem;
+  a:hover {
+    text-decoration: underline;
+  }
+}
+.panel,
+.values article {
+  background: white;
+  border-radius: $radius;
+  padding: clamp(1rem, 2vw, 2rem);
+}
+#model-search {
+  display: none;
+  scroll-margin-top: 12rem;
+
+  &:target {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  label { width: min(100%, 20rem); }
+  a { padding-block: .65rem; text-decoration: underline; }
+  &:target + .categories-nav { display: none; }
+}
+
+// Native select supports keyboard type-ahead; show the chosen model's card.
+@each $model in circuit-blue, court-bloom, tempo-knit, velocity-x {
+  #model-search:target:has(option[value="#{$model}"]:checked)
+    ~ .product-list .product-card:not([data-model="#{$model}"]) {
+    display: none;
+  }
+}
+
+.categories-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  a {
+    border-radius: 2rem;
+    background: white;
+    padding: 0.55rem 1rem;
+    scroll-margin-top: 12rem;
+  }
+  a:target,
+  &:not(:has(:target)) #all {
+    background: $ink;
+    color: white;
+  }
+}
+// A category link selects the matching cards using its URL fragment.
+@each $category in men, women, sport {
+  .categories-nav:has(##{$category}:target)
+    + .product-list
+    .product-card:not(.#{$category}) {
+    display: none;
+  }
+}
+.story-sections {
+  @include flex-columns(2, clamp(1.5rem, 5vw, 5rem));
+}
+.story-sections h2 {
+  font-size: clamp(1.5rem, 2.3vw, 2.2rem);
+  margin-bottom: 1rem;
+}
+.story-hero {
+  display: flex;
+  align-items: center;
+  background: $ink;
+  border-radius: $radius;
+  overflow: hidden;
+  color: white;
+  div {
+    flex: 1;
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 4rem);
+  }
+  .eyebrow {
+    color: #ff925c;
+  }
+  h1 {
+    margin: 0.65rem 0 1rem;
+  }
+  img {
+    width: 45%;
+    align-self: stretch;
+    max-height: 33rem;
+    object-fit: cover;
+  }
+  .button {
+    margin-top: 1.4rem;
+  }
+}
+.story-sections {
+  margin-block: 3rem;
+}
+.values {
+  @include flex-columns(3);
+  margin-top: 1.2rem;
+  h3 {
+    margin-bottom: 0.5rem;
+  }
+}
+@include below($mobile) {
+  .story-sections,
+  .values {
+    > * { flex-basis: 100%; }
+  }
+  .interior {
+    padding-top: 6.4rem;
+  }
+  .story-hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .story-hero img {
+    width: 100%;
+    height: 18rem;
+    object-position: center 35%;
+  }
+}
+

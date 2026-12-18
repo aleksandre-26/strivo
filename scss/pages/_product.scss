@@ -1,0 +1,122 @@
+@use '../abstracts' as *;
+
+.product-detail {
+  display: flex;
+  align-items: stretch;
+  background: $white;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: $shadow;
+}
+
+.product-gallery {
+  flex: 1.15;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: #eae9e5;
+}
+
+.gallery-stage {
+  --photo-height: clamp(13rem, 25vw, 22rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.gallery-view {
+  display: none;
+  width: 100%;
+  border-radius: .5rem;
+  cursor: zoom-in;
+
+  img {
+    width: 100%;
+    height: var(--photo-height);
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+}
+
+// The side-view image has generous white margins above and below the shoe.
+.gallery-view[data-view="1"] img {
+  max-width: calc(var(--photo-height) * 1.8);
+  margin-inline: auto;
+  object-fit: cover;
+}
+
+// The checked thumbnail determines which full-size photo link is visible.
+@for $i from 1 through 4 {
+  .product-gallery:has(input[value="#{$i}"]:checked) .gallery-view[data-view="#{$i}"] {
+    display: block;
+  }
+}
+
+.gallery-picker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+
+  label {
+    position: relative;
+    width: clamp(2.75rem, 6vw, 4rem);
+    aspect-ratio: 1;
+    background: white;
+    border: 2px solid transparent;
+    border-radius: .55rem;
+    cursor: pointer;
+  }
+  label:has(:checked) { border-color: $ink; }
+  label:has(:focus-visible) { outline: 3px solid #2469a8; outline-offset: 2px; }
+  input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+  img { width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+}
+
+.product-info {
+  min-width: 0;
+  flex: 1;
+  padding: clamp(1.25rem, 3.5vw, 3rem);
+  h1 { margin: .4rem 0 .65rem; font-size: clamp(2.35rem, 4.8vw, 4.65rem); }
+  .button { width: 100%; margin-top: 1rem; color: $ink; justify-content: space-between; }
+  .button:hover { color: $white; }
+}
+
+.detail-price { font-size: 1.55rem; font-weight: 700; }
+
+.product-sizes {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dcdad5;
+  h2 { font: 700 .9rem/1.5 $font; text-transform: none; letter-spacing: normal; }
+  ul { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; list-style: none; padding: 0; }
+  li { padding: .25rem .65rem; background: $paper; border-radius: .35rem; font-size: .9rem; }
+}
+
+.product-description { color: $muted; margin-block: 1.25rem; }
+.product-service {
+  border-block: 1px solid #dcdad5;
+  summary { padding-block: .75rem; font-weight: 600; cursor: pointer; }
+  p { padding-bottom: .85rem; color: $muted; }
+}
+
+.related {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  h2 { margin-bottom: 1rem; font-size: clamp(1.5rem, 2.4vw, 2.25rem); }
+  .product-list { @include flex-columns(3, 1rem); }
+}
+
+@include below($mobile) {
+  .product-detail { flex-direction: column; }
+  .product-gallery { gap: .6rem; }
+  .gallery-stage { --photo-height: clamp(8.5rem, 32vw, 12rem); }
+  .related .product-list { @include flex-columns(2, .75rem); }
+}

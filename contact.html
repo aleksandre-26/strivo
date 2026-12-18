@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contact STRIVO in Tbilisi or try our demonstration contact form."
+    />
+    <title>Contact | STRIVO</title>
+    <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-contact">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="logo" href="index.html" aria-label="STRIVO home"
+        ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+      >
+      <nav class="primary-nav" id="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <div class="tools">
+        <a class="icon-button" href="products.html#model-search" aria-label="Search products">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+        </a>
+        <button
+          type="button"
+          class="icon-button mobile-menu"
+          popovertarget="mobile-navigation"
+          aria-label="Main menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/sprite.svg#menu"></use>
+          </svg>
+        </button>
+        <nav popover id="mobile-navigation" aria-label="Mobile navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <a class="icon-button bag" href="cart.html" aria-label="Shopping cart, 1 item">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#bag"></use></svg>
+          <span class="bag-count" aria-hidden="true">1</span>
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap interior">
+        <nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / Contact</nav>
+        <div class="contact-layout">
+          <section class="contact-info" aria-labelledby="contact-title">
+            <div class="contact-cover">
+              <h1 id="contact-title">Contact us</h1>
+            </div>
+            <div class="contact-details">
+              <p>Questions about a pair, sizing or delivery? Reach out to STRIVO.</p>
+              <address>
+                <a class="contact-link" href="mailto:aleks.lomtadze@gmail.com">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#mail"></use></svg>
+                  <span><small>Email</small>aleks.lomtadze@gmail.com</span>
+                </a>
+                <a class="contact-link" href="tel:+995599111907">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#support"></use></svg>
+                  <span><small>Phone</small>+995 599 11 19 07</span>
+                </a>
+                <p class="contact-location">Tbilisi, Georgia</p>
+              </address>
+            </div>
+          </section>
+          <section class="message-panel" aria-labelledby="message-title">
+            <h2 id="message-title">Message preview</h2>
+            <p class="form-note" id="form-note">Try the form below. To send a message to STRIVO, use the email link.</p>
+            <form class="contact-form" action="contact.html#form-preview" method="get" aria-describedby="form-note">
+              <div class="contact-sender">
+                <label>Full name<input autocomplete="name" required /></label>
+                <label>Email address<input type="email" autocomplete="email" required /></label>
+              </div>
+              <label>Subject<input required /></label>
+              <label>Message<textarea rows="5" required></textarea></label>
+              <button class="button">Check message <span aria-hidden="true">→</span></button>
+            </form>
+            <p id="form-preview" class="feedback" tabindex="-1">Demo form checked. Entries stay private.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-columns">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="STRIVO home"
+            ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+          >
+          <p>Every step. Every style. Every day.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Follow Us</h2>
+          <ul>
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>TikTok</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h2>Contact</h2>
+          <address>
+            Tbilisi, Georgia<br /><a href="mailto:aleks.lomtadze@gmail.com"
+              >aleks.lomtadze@gmail.com</a
+            ><br /><a href="tel:+995599111907">+995 599 11 19 07</a>
+          </address>
+        </div>
+      </div>
+      <small>© 2026 STRIVO. All rights reserved.</small>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Browse STRIVO shoes by category." />
+    <title>Products | STRIVO</title>
+    <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-products">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="logo" href="index.html" aria-label="STRIVO home"
+        ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+      >
+      <nav class="primary-nav" id="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <a class="icon-button" href="products.html#model-search" aria-label="Search products">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+        </a>
+        <button
+          type="button"
+          class="icon-button mobile-menu"
+          popovertarget="mobile-navigation"
+          aria-label="Main menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/sprite.svg#menu"></use>
+          </svg>
+        </button>
+        <nav popover id="mobile-navigation" aria-label="Mobile navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html" aria-current="page">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="icon-button bag" href="cart.html" aria-label="Shopping cart, 1 item">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#bag"></use></svg>
+          <span class="bag-count" aria-hidden="true">1</span>
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap interior">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> / Products
+        </nav>
+        <h1>Shop All Products</h1>
+        <search id="model-search" tabindex="-1" aria-label="Find a shoe">
+          <label for="model">Find a shoe by name
+            <select id="model">
+              <option value="">All models</option>
+              <option value="circuit-blue">Circuit Blue</option>
+              <option value="court-bloom">Court Bloom</option>
+              <option value="tempo-knit">Tempo Knit</option>
+              <option value="velocity-x">Velocity X</option>
+            </select>
+          </label>
+          <a href="#all">Browse by category</a>
+        </search>
+        <nav class="categories-nav" aria-label="Filter by category">
+          <a id="all" href="#all">All</a><a id="men" href="#men">Men</a
+          ><a id="women" href="#women">Women</a
+          ><a id="sport" href="#sport">Sport</a>
+        </nav>
+        <div class="product-list">
+          <article class="product-card men" data-model="velocity-x">
+            <a class="product-photo" href="product.html"
+              ><img
+                loading="lazy"
+                src="assets/images/1102.jpg"
+                alt="STRIVO Velocity X"
+              /><span class="badge">NEW</span></a
+            >
+            <div class="card-info">
+              <small>Men’s Running Shoes</small>
+              <h3><a href="product.html">STRIVO Velocity X</a></h3>
+              <div class="card-actions">
+                <strong>249 ₾</strong
+                ><a class="button" href="product.html">View pair</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card women" data-model="court-bloom">
+            <a class="product-photo" href="court-bloom.html"
+              ><img
+                loading="lazy"
+                src="assets/images/1101.jpg"
+                alt="STRIVO Court Bloom"
+              /><span class="badge">NEW</span></a
+            >
+            <div class="card-info">
+              <small>Women’s Lifestyle Shoes</small>
+              <h3><a href="court-bloom.html">STRIVO Court Bloom</a></h3>
+              <div class="card-actions">
+                <strong>219 ₾</strong
+                ><a class="button" href="court-bloom.html">View pair</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card sport" data-model="tempo-knit">
+            <a class="product-photo" href="tempo-knit.html"
+              ><img
+                loading="lazy"
+                src="assets/images/1103.jpg"
+                alt="STRIVO Tempo Knit"
+              /><span class="badge">NEW</span></a
+            >
+            <div class="card-info">
+              <small>Sport Training Shoes</small>
+              <h3><a href="tempo-knit.html">STRIVO Tempo Knit</a></h3>
+              <div class="card-actions">
+                <strong>229 ₾</strong
+                ><a class="button" href="tempo-knit.html">View pair</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card sport" data-model="circuit-blue">
+            <a class="product-photo" href="circuit-blue.html"
+              ><img
+                loading="lazy"
+                src="assets/images/1104.jpg"
+                alt="STRIVO Circuit Blue"
+              /><span class="badge">NEW</span></a
+            >
+            <div class="card-info">
+              <small>Sport Track Shoes</small>
+              <h3><a href="circuit-blue.html">STRIVO Circuit Blue</a></h3>
+              <div class="card-actions">
+                <strong>279 ₾</strong
+                ><a class="button" href="circuit-blue.html">View pair</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-columns">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="STRIVO home"
+            ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+          >
+          <p>Every step. Every style. Every day.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Follow Us</h2>
+          <ul>
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>TikTok</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h2>Contact</h2>
+          <address>
+            Tbilisi, Georgia<br /><a href="mailto:aleks.lomtadze@gmail.com"
+              >aleks.lomtadze@gmail.com</a
+            ><br /><a href="tel:+995599111907">+995 599 11 19 07</a>
+          </address>
+        </div>
+      </div>
+      <small>© 2026 STRIVO. All rights reserved.</small>
+    </footer>
+  </body>
+</html>

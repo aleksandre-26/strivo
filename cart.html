@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Explore the STRIVO demo shopping cart." />
+    <title>Shopping Cart | STRIVO</title>
+    <link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page-cart">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="logo" href="index.html" aria-label="STRIVO home"
+        ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+      >
+      <nav class="primary-nav" id="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="tools">
+        <a class="icon-button" href="products.html#model-search" aria-label="Search products">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+        </a>
+        <button
+          type="button"
+          class="icon-button mobile-menu"
+          popovertarget="mobile-navigation"
+          aria-label="Main menu"
+        >
+          <svg class="icon" aria-hidden="true">
+            <use href="assets/icons/sprite.svg#menu"></use>
+          </svg>
+        </button>
+        <nav popover id="mobile-navigation" aria-label="Mobile navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="icon-button bag" href="cart.html" aria-label="Shopping cart, 1 item">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#bag"></use></svg>
+          <span class="bag-count" aria-hidden="true">1</span>
+        </a>
+      </div>
+    </header>
+    <main id="main">
+      <div class="wrap interior">
+        <nav class="crumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> / Shopping Cart
+        </nav>
+        <header class="cart-heading">
+          <h1>Shopping cart</h1>
+          <span>1 item</span>
+        </header>
+        <div class="cart-layout">
+          <article class="cart-item" aria-labelledby="item-name">
+            <div class="cart-product">
+              <a class="cart-photo" href="product.html" aria-label="View STRIVO Velocity X">
+                <img src="assets/images/1102-cart.jpg" alt="Charcoal and silver running shoe" width="400" height="400" />
+              </a>
+              <div class="cart-description">
+                <p>Men’s running shoes</p>
+                <h2 id="item-name"><a href="product.html">STRIVO Velocity X</a></h2>
+                <p>Size <strong>EU 42</strong></p>
+              </div>
+            </div>
+            <div class="cart-column">
+              <span class="cart-label" id="quantity-label">Quantity</span>
+              <div class="cart-quantity" role="group" aria-labelledby="quantity-label">
+                <button type="button" aria-label="Decrease quantity" disabled>−</button>
+                <b>1</b>
+                <button type="button" aria-label="Increase quantity" disabled>+</button>
+              </div>
+            </div>
+            <div class="cart-column cart-price">
+              <span class="cart-label">Price</span>
+              <strong>249 ₾</strong>
+            </div>
+          </article>
+          <section class="cart-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">Order summary</h2>
+            <dl>
+              <div><dt>Subtotal</dt><dd>249 ₾</dd></div>
+              <div><dt>Delivery</dt><dd>Free</dd></div>
+              <div class="cart-total"><dt>Total</dt><dd>249 ₾</dd></div>
+            </dl>
+          </section>
+          <a class="button cart-continue" href="products.html"><span aria-hidden="true">←</span> Continue shopping</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap footer-columns">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="STRIVO home"
+            ><img src="assets/icons/mark.svg" alt="" /> STRIVO</a
+          >
+          <p>Every step. Every style. Every day.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Follow Us</h2>
+          <ul>
+            <li>Facebook</li>
+            <li>Instagram</li>
+            <li>TikTok</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h2>Contact</h2>
+          <address>
+            Tbilisi, Georgia<br /><a href="mailto:aleks.lomtadze@gmail.com"
+              >aleks.lomtadze@gmail.com</a
+            ><br /><a href="tel:+995599111907">+995 599 11 19 07</a>
+          </address>
+        </div>
+      </div>
+      <small>© 2026 STRIVO. All rights reserved.</small>
+    </footer>
+  </body>
+</html>

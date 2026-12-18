@@ -1,0 +1,104 @@
+@use '../abstracts' as *;
+
+.contact-layout {
+  display: flex;
+  max-width: 68rem;
+  margin-inline: auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: $white;
+  box-shadow: $shadow;
+}
+
+.contact-info {
+  flex: 0 0 42%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: $ink;
+  color: $white;
+}
+
+.contact-cover {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  min-height: 14rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background:
+    linear-gradient(0deg, rgba(14, 14, 14, .9), transparent 80%),
+    url('../assets/images/sport.jpg') center 70% / cover;
+
+  h1 { font-size: clamp(2.5rem, 4vw, 4rem); }
+}
+
+.contact-details {
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  > p { color: #ddd; max-width: 32ch; }
+  address { margin-top: 1.25rem; }
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  padding-block: .8rem;
+  border-top: 1px solid #424242;
+  overflow-wrap: anywhere;
+
+  .icon { flex: none; color: #ff854e; }
+  small { display: block; color: #bdbdbd; font-size: .78rem; }
+  &:hover span { text-decoration: underline; text-underline-offset: .2em; }
+  &:focus-visible { outline-color: #ffad80; }
+}
+
+.contact-location {
+  margin-top: .65rem;
+  color: #ccc;
+  font-size: .88rem;
+}
+
+.message-panel {
+  flex: 1;
+  min-width: 0;
+  padding: clamp(1.25rem, 3.5vw, 3rem);
+  h2 { font-size: clamp(1.65rem, 2.8vw, 2.6rem); }
+  .form-note { margin: .75rem 0 1.75rem; color: $muted; }
+  .feedback:target {
+    margin-top: 1rem;
+    border-left: 3px solid $orange;
+    padding: .65rem .85rem;
+    background: $paper;
+  }
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  input, textarea {
+    width: 100%;
+    background: #fafaf8;
+    font-size: 1rem;
+    font-weight: 400;
+  }
+  .button { justify-content: space-between; gap: 1.5rem; color: $ink; }
+  .button:hover { color: $white; }
+}
+
+.contact-sender {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  label { flex: 1 1 11rem; min-width: 0; }
+}
+
+@include below($mobile) {
+  .contact-layout { flex-direction: column; }
+  .contact-info { flex: auto; }
+  .contact-cover { min-height: 10rem; background-position: center 75%; }
+  .contact-details > p { max-width: none; }
+  .contact-sender { flex-direction: column; }
+  .contact-sender label { flex: auto; }
+  .contact-form .button { width: 100%; }
+}

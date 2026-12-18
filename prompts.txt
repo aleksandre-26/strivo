@@ -1,0 +1,1286 @@
+# STRIVO — Complete Responsive E-Commerce Website
+
+# C — CONTEXT
+
+I am developing STRIVO, a modern, premium footwear e-commerce website for my IT STEP Academy frontend development project.
+
+You are running inside Visual Studio Code through the Codex extension. The STRIVO project folder is already open in the current VS Code workspace.
+
+All available images and graphical assets have been placed inside the project folder.
+
+I have also provided a design reference named Strivoppp.webp or attached it directly to this conversation.
+
+The design reference contains:
+
+- Left side: Desktop homepage design.
+- Right side: Mobile homepage design.
+- Top section: STRIVO brand color palette.
+
+The supplied design must be the primary visual source of truth for the homepage.
+
+The remaining pages must be created independently using the same STRIVO visual identity, typography, components, colors, spacing, and design principles.
+
+The website must look professional, modern, premium, visually consistent, and fully responsive.
+
+This is an academic frontend project. The source code must be clean, understandable, and easy for me to explain during my examination.
+
+# R — ROLE
+
+Act as a senior frontend developer, UI/UX designer, SCSS architect, responsive web design specialist, and quality assurance engineer.
+
+You have extensive experience developing professional e-commerce websites using HTML5, SCSS, CSS3, and Vanilla JavaScript.
+
+Your responsibilities are to:
+
+- Accurately implement the supplied design.
+- Create all missing website pages.
+- Develop a consistent design system.
+- Implement responsive desktop, tablet, and mobile layouts.
+- Organize a modular SCSS architecture.
+- Implement working frontend functionality.
+- Maintain clean and understandable source code.
+- Test and fix the completed website.
+
+Do not unnecessarily overengineer the project.
+
+# A — ACTION
+
+## 1. Inspect the VS Code workspace
+
+Before implementation:
+
+- Inspect the entire current workspace.
+- Identify all available images, logos, icons, fonts, and design reference files.
+- Examine image dimensions and visual content.
+- Determine which images belong to the hero, categories, products, and other sections.
+- Inspect existing HTML, CSS, SCSS, and JavaScript files if present.
+- Check whether Dart Sass is installed.
+- Use the existing project folder as the project root.
+- Preserve original image assets.
+- Do not delete unrelated files.
+- Do not create an unnecessary nested STRIVO project folder.
+
+Use the actual existing image filenames and paths.
+
+Never reference nonexistent images.
+
+Do not use the full design screenshot as the website background. Recreate every section using real HTML elements, SCSS, and individual image assets.
+
+If an asset is missing, use an appropriate existing asset or a clearly identified temporary placeholder. Report missing assets in the final summary.
+
+## 2. Technology requirements
+
+Use:
+
+- HTML5
+- SCSS / Dart Sass
+- CSS3
+- Vanilla JavaScript
+- CSS Flexbox
+- CSS Grid
+- SVG icons
+- localStorage
+
+Do not use:
+
+- React
+- Angular
+- Vue
+- Bootstrap
+- Tailwind CSS
+- jQuery
+- TypeScript
+- PHP
+- Backend frameworks
+- Unnecessary packages or dependencies
+
+The completed website must run on a simple static web server, including the VS Code Live Server extension.
+
+All website styling must originate from SCSS source files.
+
+## 3. Required website pages
+
+Create six fully implemented and interconnected pages:
+
+1. Home — index.html
+2. Products — products.html
+3. Product Details — product.html
+4. Shopping Cart — cart.html
+5. About Us — about.html
+6. Contact — contact.html
+
+All six pages must have fully responsive desktop, tablet, and mobile layouts.
+
+Do not stop after completing the homepage.
+
+## 4. Home page — index.html
+
+Recreate the supplied desktop and mobile homepage references as accurately as possible.
+
+Pay close attention to:
+
+- Layout proportions.
+- Typography.
+- Image positioning.
+- Colors.
+- Section heights.
+- Padding.
+- Margins.
+- Alignment.
+- Border radius.
+- Button sizes.
+- Responsive behavior.
+
+### Header and navigation
+
+Implement the rounded floating navigation bar shown in the reference.
+
+Desktop navigation:
+
+- STRIVO logo on the left.
+- Home.
+- Products.
+- About Us.
+- Contact.
+- Search icon.
+- Shopping cart icon.
+- Dynamic cart item counter.
+
+Mobile navigation:
+
+- STRIVO logo on the left.
+- Search icon.
+- Hamburger menu icon.
+- Shopping cart icon.
+
+Requirements:
+
+- Correct active navigation link.
+- Working mobile hamburger menu.
+- Smooth opening and closing.
+- Search functionality.
+- Accessible keyboard navigation.
+- Close the mobile menu when clicking outside it or pressing Escape.
+
+Match the rounded light-colored navigation design from the reference.
+
+### Hero section
+
+Recreate the hero section using the supplied footwear banner.
+
+Include the following exact text:
+
+NEW COLLECTION 2026
+
+MOVE  
+YOUR WAY.
+
+Every step. Every style. Every day.
+
+SHOP NOW →
+
+Desktop requirements:
+
+- Large hero background.
+- Text positioned on the left.
+- Shoe positioned on the right.
+- Floating navigation above the hero content.
+- Large, bold, italic, white heading.
+- White Shop Now button.
+
+Mobile requirements:
+
+- Reproduce the dedicated mobile hero composition.
+- Keep the shoe clearly visible in the upper portion.
+- Position the headline and button according to the mobile reference.
+- Ensure the text remains readable.
+- Prevent accidental cropping of important visual elements.
+
+The Shop Now button must open products.html.
+
+### Shop by Category
+
+Include:
+
+FIND YOUR STYLE
+
+SHOP BY CATEGORY
+
+Find the perfect pair for every occasion.
+
+Create three category cards:
+
+- MEN
+- WOMEN
+- SPORT
+
+Desktop:
+
+- Three equal-width cards in one row.
+- Consistent image dimensions.
+- Rounded image corners.
+- Category titles below each image.
+
+Mobile:
+
+- One category card per row.
+- Landscape-oriented image presentation matching the mobile reference.
+- Category names centered below the images.
+- Consistent spacing.
+
+Each category must link to the product catalog with the corresponding category filter applied.
+
+Example:
+
+products.html?category=men
+
+Add a subtle image hover effect without disrupting the layout.
+
+### New Arrivals
+
+Include:
+
+NEW ARRIVALS
+
+View All →
+
+Desktop:
+
+- Four product cards per row.
+
+Mobile:
+
+- Two product cards per row.
+
+Each product card must include:
+
+- Product image.
+- NEW badge where applicable.
+- Product category.
+- Product name.
+- Price in Georgian Lari.
+- Add to Cart button.
+- Link to the product details page.
+
+Use actual existing product images.
+
+All product images must have consistent display dimensions.
+
+Use object-fit: contain to ensure the entire shoe remains visible.
+
+Do not stretch, distort, or unnecessarily crop product images.
+
+Keep card heights, image areas, price positions, and button alignment consistent.
+
+The mobile Add to Cart buttons must occupy the available card width.
+
+### Why STRIVO?
+
+Include:
+
+MORE THAN JUST SHOES
+
+WHY STRIVO?
+
+Designed for your lifestyle. Built for every step.
+
+Create four benefit cards:
+
+- Fast Delivery — Quick and reliable shipping.
+- Premium Quality — Made for lasting comfort.
+- Easy Returns — Shop with confidence.
+- Customer Support — We're here to help.
+
+Use appropriate SVG icons:
+
+- Truck.
+- Shield.
+- Return arrow.
+- Headphones.
+
+Desktop:
+
+- Four cards per row.
+
+Mobile:
+
+- Two cards per row.
+
+Match the white cards, orange icons, rounded corners, and spacing from the reference.
+
+### Newsletter section
+
+Recreate the full-width orange newsletter section.
+
+Include:
+
+BE PART OF THE MOVEMENT
+
+JOIN THE STRIVO CLUB
+
+Be the first to discover new collections and exclusive offers.
+
+Create:
+
+- Email input.
+- Email icon where appropriate.
+- SEND button.
+- Email validation.
+- Demonstration success message.
+
+Match the desktop and mobile reference layouts.
+
+Do not claim that the newsletter actually sends or stores emails on a server.
+
+### Footer
+
+Recreate the dark footer design.
+
+Include:
+
+- STRIVO logo.
+- Brand description.
+- Explore navigation links.
+- Follow Us section.
+- Contact section.
+- Copyright notice.
+
+Explore:
+
+- Home
+- Products
+- About Us
+- Contact
+
+Follow Us:
+
+- Facebook
+- Instagram
+- TikTok
+
+Contact:
+
+- Tbilisi, Georgia.
+- Existing email address if provided.
+- Existing phone number if provided.
+
+Do not invent personal contact information or social media URLs.
+
+Use the actual details from the design reference or existing project files when available.
+
+Desktop:
+
+- Multi-column footer.
+
+Mobile:
+
+- Logo and description first.
+- Explore and Follow Us columns.
+- Contact information below.
+- Copyright at the bottom.
+
+## 5. Products page — products.html
+
+Create a complete professional product catalog using the STRIVO design system.
+
+Include:
+
+- Shared responsive header.
+- Page banner or introductory heading.
+- Breadcrumb navigation.
+- Shop All Products heading.
+- Search input.
+- Category filters.
+- Price filter.
+- Sorting controls.
+- Product results counter.
+- Responsive product grid.
+- Reset filters button.
+- Empty results state.
+- Shared footer.
+
+Categories:
+
+- All
+- Men
+- Women
+- Sport
+
+Sorting options:
+
+- Default
+- Price: Low to High
+- Price: High to Low
+- Name: A to Z
+- Name: Z to A
+- Newest
+
+Product cards must use the same reusable component as the homepage.
+
+Use at least eight distinct products if sufficient product images are available.
+
+If fewer product images exist, use the available distinct products instead of unnecessarily duplicating images.
+
+Use fictional STRIVO product names and demonstration prices where necessary.
+
+Store all product data in a shared JavaScript data file.
+
+Each product should contain:
+
+- Unique ID.
+- Product name.
+- Category.
+- Price.
+- Main image.
+- Additional images when available.
+- Description.
+- Available sizes.
+- Availability.
+- New arrival status.
+
+Category filtering must support URL parameters.
+
+Desktop:
+
+- Professional filter layout.
+- Four-column product grid where space permits.
+
+Tablet:
+
+- Two or three product columns.
+
+Mobile:
+
+- Two-column product grid.
+- Compact filtering controls.
+- No horizontal overflow.
+
+## 6. Product Details page — product.html
+
+Create a reusable dynamic product details page.
+
+Example:
+
+product.html?id=1
+
+Include:
+
+- Shared header.
+- Breadcrumb navigation.
+- Main product image.
+- Image thumbnails when available.
+- Product name.
+- Product category.
+- Product price.
+- Product description.
+- Size selection.
+- Quantity selector.
+- Product availability.
+- Add to Cart button.
+- Delivery information.
+- Return information.
+- Related products.
+- Shared footer.
+
+Shoe sizes may include:
+
+- EU 36
+- EU 37
+- EU 38
+- EU 39
+- EU 40
+- EU 41
+- EU 42
+- EU 43
+- EU 44
+- EU 45
+- EU 46
+
+Display only sizes available for the selected product.
+
+Requirements:
+
+- Clearly highlight the selected shoe size.
+- Prevent adding a product without selecting a required size.
+- Display an understandable validation message.
+- Prevent invalid quantities.
+- Load the correct product using its URL parameter.
+- Handle invalid or missing product IDs gracefully.
+- Allow users to return to the catalog.
+- Use the same shared product data as the homepage and catalog.
+
+Desktop:
+
+- Product image on the left.
+- Product information on the right.
+
+Mobile:
+
+- Product image first.
+- Product information below.
+- Full-width primary action button.
+
+## 7. Shopping Cart page — cart.html
+
+Create a functional frontend shopping cart.
+
+Include:
+
+- Shared header.
+- Shopping Cart heading.
+- Product images.
+- Product names.
+- Selected shoe sizes.
+- Unit prices.
+- Quantity increase and decrease buttons.
+- Remove product button.
+- Individual product totals.
+- Subtotal.
+- Delivery cost.
+- Total amount.
+- Continue Shopping button.
+- Demonstration checkout button.
+- Empty cart state.
+- Shared footer.
+
+Use localStorage for cart persistence.
+
+Requirements:
+
+- Cart data must survive browser refreshes.
+- Cart data must be shared across all pages.
+- Cart counter must update automatically.
+- Adding identical product IDs with identical sizes must increase the quantity.
+- Different sizes must remain separate cart entries.
+- Quantity must not become negative or zero through invalid operations.
+- All prices and totals must update automatically.
+- Removing items must work correctly.
+- Invalid stored data must not crash the website.
+- An empty cart must display a clear message and Shop Now button.
+
+When a homepage or catalog product requires a size selection, direct the customer to the product details page or provide a functional size selector before adding the product.
+
+Use Georgian Lari (₾) for all prices.
+
+The checkout button must clearly indicate that this is a frontend demonstration.
+
+Do not implement real payment processing, customer accounts, or backend order creation.
+
+## 8. About Us page — about.html
+
+Create a professional brand presentation page.
+
+Include:
+
+- Shared responsive header.
+- About STRIVO hero section.
+- Brand introduction.
+- Our Story.
+- Our Mission.
+- Our Values.
+- Quality, comfort, and performance sections.
+- Why STRIVO benefit cards.
+- Shop Now call-to-action.
+- Shared footer.
+
+Use existing images where appropriate.
+
+Maintain the same premium sportswear aesthetic as the homepage.
+
+Use realistic but fictional demonstration brand content.
+
+Do not invent certifications, manufacturing claims, awards, or real business achievements.
+
+The About Us page must not look like a completely different website.
+
+## 9. Contact page — contact.html
+
+Create a professional responsive contact page.
+
+Include:
+
+- Shared header.
+- Contact Us heading.
+- Short introduction.
+- Contact information.
+- Location: Tbilisi, Georgia.
+- Existing email and phone number where available.
+- Social media links where available.
+- Contact form.
+- Shared footer.
+
+Contact form fields:
+
+- Full Name.
+- Email Address.
+- Subject.
+- Message.
+- Send Message button.
+
+Requirements:
+
+- Required field validation.
+- Valid email format.
+- Accessible field labels.
+- Clear error messages.
+- Demonstration success message.
+- Keyboard accessibility.
+
+Do not claim that messages have actually been delivered.
+
+Desktop:
+
+- Contact information and contact form in a two-column layout.
+
+Mobile:
+
+- Single-column layout.
+- Full-width input fields and submit button.
+
+## 10. STRIVO design system
+
+Extract the actual brand colors from the supplied design reference.
+
+Use these approximate colors as initial values:
+
+- Primary orange: #FF4D00
+- Dark background: #161616
+- Secondary gray: #555555
+- Light background: #F3F2EE
+- White: #FFFFFF
+
+Create a consistent visual identity using:
+
+- Bold italic headings.
+- Premium sportswear aesthetics.
+- Orange primary buttons.
+- Black and white typography.
+- Light section backgrounds.
+- Rounded cards.
+- Subtle card shadows.
+- Consistent border radii.
+- Consistent spacing.
+- Dark footer.
+- High-quality product photography.
+
+Inspect any existing font assets.
+
+Use the closest available font to the supplied reference.
+
+If exact fonts are unavailable, select a suitable fallback and document it.
+
+Do not redesign the supplied homepage.
+
+Do not add random gradients, excessive animations, decorative elements, or inconsistent colors.
+
+## 11. Responsive design
+
+Treat both the supplied desktop and mobile designs as independent layout references.
+
+Target desktop width: 1440px.
+
+Target mobile width: 390px.
+
+Support at least the following viewport widths:
+
+- 320px
+- 375px
+- 390px
+- 430px
+- 576px
+- 768px
+- 992px
+- 1200px
+- 1440px
+- 1920px
+
+Use:
+
+- CSS Flexbox.
+- CSS Grid.
+- Responsive units.
+- rem.
+- Percentages.
+- min().
+- max().
+- clamp().
+- SCSS media query mixins.
+
+Desktop layout:
+
+- Horizontal navigation.
+- Three category cards per row.
+- Four product cards per row.
+- Four benefit cards per row.
+- Multi-column footer.
+
+Tablet layout:
+
+- Adapt columns naturally.
+- Maintain readable typography.
+- Avoid excessive empty spaces.
+- Adjust navigation based on available space.
+
+Mobile layout:
+
+- Compact rounded header.
+- Logo, search, hamburger menu, and cart icons.
+- Dedicated mobile hero composition.
+- One category card per row.
+- Two product cards per row.
+- Two benefit cards per row.
+- Compact newsletter.
+- Responsive footer.
+
+Important:
+
+- Do not simply shrink the desktop version.
+- Match the mobile reference.
+- Prevent horizontal scrolling.
+- Prevent text overflow.
+- Prevent overlapping elements.
+- Prevent distorted images.
+- Keep buttons comfortably accessible.
+- Keep consistent card dimensions.
+- Ensure the entire product image is visible.
+- Use appropriate image aspect ratios and object positioning.
+
+## 12. SCSS architecture
+
+SCSS is mandatory.
+
+Do not write the entire stylesheet in one large file.
+
+Use modern, modular SCSS architecture.
+
+Implement:
+
+- SCSS variables.
+- Nesting.
+- Mixins.
+- Partials.
+- @use.
+- @forward.
+- Media queries.
+- Reusable styles.
+- Centralized design tokens.
+
+Create variables for:
+
+- Primary and secondary colors.
+- Background colors.
+- Text colors.
+- Font families.
+- Font sizes.
+- Font weights.
+- Spacing.
+- Container widths.
+- Border radii.
+- Shadows.
+- Breakpoints.
+- Transitions.
+- Z-index values where needed.
+
+Create reusable mixins for:
+
+- Responsive breakpoints.
+- Flexbox centering.
+- Container layouts.
+- Buttons.
+- Responsive grid layouts.
+
+Use SCSS nesting appropriately without excessive nesting levels.
+
+Use modern Sass module syntax.
+
+Do not use deprecated Sass @import.
+
+Avoid deprecated Sass functions and compilation warnings where possible.
+
+Separate:
+
+- Global styles.
+- Layout styles.
+- Component styles.
+- Page-specific styles.
+- Responsive behavior.
+
+Compile all SCSS source files into css/main.css.
+
+HTML files must reference the compiled CSS file, not the SCSS files.
+
+Never manually modify compiled CSS instead of its SCSS source.
+
+## 13. JavaScript functionality
+
+Use clean Vanilla JavaScript.
+
+Implement:
+
+- Mobile hamburger navigation.
+- Search panel.
+- Product search.
+- Category filtering.
+- Price filtering.
+- Product sorting.
+- Dynamic product rendering.
+- Dynamic product details.
+- Shoe size selection.
+- Quantity controls.
+- Add to Cart.
+- Remove from Cart.
+- Cart counter.
+- Cart totals.
+- localStorage persistence.
+- Newsletter validation.
+- Contact form validation.
+- Accessible success and error notifications.
+
+Maintain a single shared source of product data.
+
+Maintain a single shared shopping cart implementation.
+
+Avoid duplicated functionality across JavaScript files.
+
+Use readable variable and function names.
+
+Use const and let appropriately.
+
+Avoid unnecessary complexity, external libraries, and advanced architectural patterns that are unsuitable for a beginner frontend project.
+
+Keep all JavaScript understandable for an IT STEP Academy student.
+
+## 14. Animations and interactions
+
+Add subtle professional animations:
+
+- Button hover effects.
+- Category image hover effects.
+- Product card hover effects.
+- Smooth mobile navigation transitions.
+- Smooth search panel transitions.
+- Visible active and selected states.
+- At least one custom CSS @keyframes animation.
+
+Use animations only where they improve the user experience.
+
+Respect prefers-reduced-motion.
+
+Avoid excessive animation, heavy effects, or layout shifts.
+
+## 15. Code quality
+
+Use semantic HTML5 elements:
+
+- header
+- nav
+- main
+- section
+- article
+- aside
+- footer
+
+Requirements:
+
+- Correct heading hierarchy.
+- Meaningful class names.
+- Consistent naming conventions.
+- Clean indentation.
+- Accessible image alt attributes.
+- Accessible form labels.
+- ARIA attributes where appropriate.
+- Keyboard-accessible controls.
+- Visible focus states.
+- No unnecessary inline styles.
+- No duplicated JavaScript logic.
+- No unused code.
+- No broken links.
+- No broken images.
+- No browser console errors.
+- No unnecessary dependencies.
+
+Use consistent class naming, preferably a simple BEM-inspired approach.
+
+Add short, useful comments explaining important SCSS and JavaScript concepts.
+
+Do not comment every line.
+
+Use English for:
+
+- Website content.
+- File names.
+- CSS class names.
+- Variables.
+- Functions.
+- Code comments.
+
+Use Georgian for the final implementation report.
+
+## 16. Performance and SEO
+
+Implement:
+
+- Unique HTML page titles.
+- Meta descriptions.
+- Viewport meta tags.
+- Favicon if a suitable asset exists.
+- Lazy loading for appropriate below-the-fold images.
+- Efficient image sizing.
+- Correct image aspect ratios.
+- Minimal unnecessary JavaScript.
+- Efficient CSS.
+- Semantic page structure.
+
+Do not lazy-load the main hero image if doing so delays its initial display.
+
+Do not introduce heavy dependencies.
+
+## 17. Testing and quality assurance
+
+After implementation, test every page.
+
+Test:
+
+- All six HTML pages.
+- SCSS compilation.
+- All navigation links.
+- All image paths.
+- Desktop navigation.
+- Mobile navigation.
+- Search panel.
+- Product search.
+- Category filtering.
+- Price filtering.
+- Sorting.
+- Category URL parameters.
+- Product details URL parameters.
+- Shoe size selection.
+- Add to Cart.
+- Cart counter.
+- Cart persistence after refresh.
+- Quantity increase and decrease.
+- Product removal.
+- Price calculations.
+- Empty cart state.
+- Empty product search state.
+- Invalid product ID handling.
+- Newsletter validation.
+- Contact form validation.
+- Keyboard navigation.
+- Responsive layouts.
+- Horizontal overflow.
+- Browser console errors.
+
+If browser automation or browser inspection tools are available, use them to test the website.
+
+Capture or inspect screenshots at:
+
+- 1440px desktop.
+- 768px tablet.
+- 390px mobile.
+- 320px small mobile.
+
+Compare the desktop and mobile homepage against the supplied reference.
+
+Correct visible differences in:
+
+- Spacing.
+- Alignment.
+- Image positioning.
+- Typography.
+- Section heights.
+- Header layout.
+- Card sizes.
+- Button sizes.
+- Footer layout.
+
+Do not claim that a test passed unless it was actually performed.
+
+Report any tests that could not be executed.
+
+# F — FORMAT
+
+## 18. Project directory structure
+
+Organize the existing workspace approximately as follows:
+
+    STRIVO/
+    │
+    ├── index.html
+    ├── products.html
+    ├── product.html
+    ├── cart.html
+    ├── about.html
+    ├── contact.html
+    │
+    ├── assets/
+    │   ├── images/
+    │   │   ├── hero/
+    │   │   ├── categories/
+    │   │   ├── products/
+    │   │   └── brand/
+    │   ├── icons/
+    │   └── fonts/
+    │
+    ├── scss/
+    │   ├── abstracts/
+    │   │   ├── _variables.scss
+    │   │   ├── _mixins.scss
+    │   │   └── _index.scss
+    │   │
+    │   ├── base/
+    │   │   ├── _reset.scss
+    │   │   ├── _global.scss
+    │   │   └── _typography.scss
+    │   │
+    │   ├── layout/
+    │   │   ├── _container.scss
+    │   │   ├── _header.scss
+    │   │   ├── _navigation.scss
+    │   │   └── _footer.scss
+    │   │
+    │   ├── components/
+    │   │   ├── _buttons.scss
+    │   │   ├── _product-card.scss
+    │   │   ├── _category-card.scss
+    │   │   ├── _benefit-card.scss
+    │   │   ├── _forms.scss
+    │   │   ├── _badges.scss
+    │   │   └── _newsletter.scss
+    │   │
+    │   ├── pages/
+    │   │   ├── _home.scss
+    │   │   ├── _products.scss
+    │   │   ├── _product.scss
+    │   │   ├── _cart.scss
+    │   │   ├── _about.scss
+    │   │   └── _contact.scss
+    │   │
+    │   └── main.scss
+    │
+    ├── css/
+    │   └── main.css
+    │
+    ├── js/
+    │   ├── main.js
+    │   ├── products-data.js
+    │   ├── cart-store.js
+    │   ├── home.js
+    │   ├── products.js
+    │   ├── product.js
+    │   ├── cart.js
+    │   └── contact.js
+    │
+    ├── README.md
+    └── prompts.txt
+
+Adapt this structure to the actual existing workspace.
+
+Do not unnecessarily move or duplicate image assets if their current organization is suitable.
+
+Ensure every file is used appropriately.
+
+## 19. SCSS compilation
+
+Use the integrated VS Code terminal.
+
+First verify Sass:
+
+    sass --version
+
+Compile SCSS:
+
+    sass scss/main.scss css/main.css
+
+Development watch command:
+
+    sass --watch scss/main.scss:css/main.css
+
+If Sass is already installed, use the existing installation.
+
+If Sass is not installed, report the missing dependency and use an appropriate local installation only if authorized.
+
+Do not make unnecessary system-wide changes.
+
+Ensure the final compiled CSS file is included so the website works without requiring immediate compilation.
+
+## 20. Documentation
+
+Create README.md containing:
+
+- Project name.
+- Project description.
+- Technologies used.
+- Website pages.
+- Folder structure.
+- Design system.
+- SCSS architecture.
+- Explanation of variables.
+- Explanation of mixins.
+- Explanation of nesting.
+- Explanation of partials.
+- Explanation of @use and @forward.
+- SCSS compilation commands.
+- How to launch the website using Live Server.
+- Responsive design approach.
+- JavaScript functionality.
+- Product data structure.
+- Shopping cart logic.
+- localStorage usage.
+- Testing results.
+- Frontend-only limitations.
+
+Create prompts.txt containing this complete original CRAFT prompt.
+
+Also create PROJECT-EXPLANATION-GE.md in Georgian to help me prepare for my examination.
+
+Explain in simple Georgian:
+
+- How the website was built.
+- How HTML is organized.
+- How SCSS is organized.
+- Why SCSS was used instead of ordinary CSS.
+- What variables are.
+- What mixins are.
+- What partials are.
+- Why SCSS filenames begin with an underscore.
+- What @use and @forward do.
+- How SCSS compiles into CSS.
+- How Flexbox works in this project.
+- How CSS Grid works in this project.
+- How responsive design works.
+- How media queries work.
+- How the mobile hamburger menu works.
+- How the search functionality works.
+- How product filtering works.
+- How product sorting works.
+- How the shopping cart works.
+- How localStorage works.
+- How product images remain consistently sized.
+- How form validation works.
+
+Include at least 25 realistic examination questions with concise Georgian answers based on the actual implemented code.
+
+# T — TARGET AUDIENCE
+
+The website is intended for customers interested in stylish, modern, comfortable, and performance-oriented footwear.
+
+The project will also be evaluated by IT STEP Academy instructors.
+
+The source code must demonstrate knowledge of:
+
+- HTML5.
+- Semantic HTML.
+- CSS3.
+- SCSS.
+- Variables.
+- Mixins.
+- Partials.
+- Nesting.
+- Flexbox.
+- CSS Grid.
+- Responsive web design.
+- Media queries.
+- CSS animations.
+- Vanilla JavaScript.
+- DOM manipulation.
+- localStorage.
+
+The website must look like a professional e-commerce project while remaining understandable for a frontend development student.
+
+# FINAL EXECUTION INSTRUCTIONS
+
+You are operating directly inside VS Code with access to the current STRIVO workspace.
+
+Work directly on actual project files.
+
+Do not merely return code snippets, recommendations, theoretical explanations, or a development plan in the chat.
+
+Execute the complete implementation.
+
+Follow this sequence:
+
+Phase 1:
+- Inspect the workspace.
+- Inspect the design reference.
+- Identify and organize available assets.
+- Establish the design system.
+
+Phase 2:
+- Create the HTML page structure.
+- Create the SCSS architecture.
+- Build reusable shared components.
+- Implement the homepage.
+
+Phase 3:
+- Implement the Products page.
+- Implement the Product Details page.
+- Implement the Shopping Cart page.
+- Implement the About Us page.
+- Implement the Contact page.
+
+Phase 4:
+- Implement all responsive layouts.
+- Implement JavaScript functionality.
+- Implement shared product data.
+- Implement localStorage cart functionality.
+
+Phase 5:
+- Compile SCSS.
+- Test all pages.
+- Verify image paths.
+- Verify navigation.
+- Verify responsive behavior.
+- Verify JavaScript functionality.
+- Compare the homepage against the provided reference.
+- Fix discovered issues.
+
+Phase 6:
+- Create documentation.
+- Create prompts.txt.
+- Create PROJECT-EXPLANATION-GE.md.
+- Review the complete project.
+- Deliver the final implementation report.
+
+Proceed through all phases without unnecessarily stopping after individual sections.
+
+Make reasonable decisions independently when minor design details are unspecified.
+
+Do not overwrite unrelated files or make destructive changes.
+
+Do not deploy the website publicly.
+
+Do not add paid services, API keys, payment systems, or unnecessary dependencies.
+
+The provided homepage design is the visual source of truth.
+
+The additional pages must follow the exact same STRIVO design language.
+
+The final result must be:
+
+- Complete.
+- Responsive.
+- Visually consistent.
+- Professional.
+- Functional.
+- Cleanly organized.
+- Built with SCSS.
+- Easy to understand.
+- Ready for academic presentation.
+
+At the end, provide a final report in Georgian containing:
+
+1. Completed pages.
+2. Created and modified files.
+3. Implemented features.
+4. SCSS architecture explanation.
+5. Desktop and mobile implementation results.
+6. JavaScript functionality.
+7. Testing results.
+8. Any missing assets.
+9. Any remaining limitations.
+10. Instructions for launching the website.
+
+Do not declare the project complete until all six pages are implemented, linked together, SCSS is compiled, and all available verification steps have been performed.
+
+Start by inspecting the current workspace and then implement the complete STRIVO website.
